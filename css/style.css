@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+h1,
+h2,
+h3,
+h4,
+h5,
+button,
+p,
+a {
+  font-family: "Montserrat", sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.my-hero-providers {
+  background: url(/img/providerback.png), url(/img/providerback2.png);
+  background-size: cover;
+  background-position: center;
+}
+.my-hero-welcome {
+  background: url(/img/back-header.png), url(/img/back-header-back.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.download-app-section {
+  background: url(/img/Rectangle\ 20.png), url(/img/Rectangle\ 19.png);
+  background-size: cover;
+  background-position: center;
+}
